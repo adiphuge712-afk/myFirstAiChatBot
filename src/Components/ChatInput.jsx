@@ -39,17 +39,17 @@ const ChatInput = ({ onSend, disabled, canAttach, file, onAttach, onClearFile, n
           aria-label="Attach file"
           onClick={() => fileRef.current?.click()}
         >
-          📎
+          +
         </button>
         <input
           type="text"
-          placeholder="Ask anything..."
+          placeholder="Message Aditya's Chatbot"
           value={input}
           onChange={(e) => setInput(e.target.value)}
           onKeyDown={(e) => e.key === "Enter" && submit()}
         />
-        <button type="button" className="send-btn" onClick={submit} disabled={disabled}>
-          {disabled ? "..." : "Send"}
+        <button type="button" className="send-btn" aria-label="Send message" onClick={submit} disabled={disabled}>
+          {disabled ? "…" : "↑"}
         </button>
       </div>
     </div>
